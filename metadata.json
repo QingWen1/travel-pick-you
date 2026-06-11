@@ -1,0 +1,8 @@
+{
+  "name": "Travel Pick You",
+  "description": "Stress-free travel destination blind box selector with soothing neumorphic design.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

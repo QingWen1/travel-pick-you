@@ -1,0 +1,72 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Outfit", sans-serif;
+  --font-mono: "JetBrains Mono", monospace;
+}
+
+/* Custom scrollbar styling for the Neumorphic drawer */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: #e0e5ec;
+  border-radius: 10px;
+  box-shadow: inset 1px 1px 3px #b8bcc2, inset -1px -1px 3px #ffffff;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #c3c9d2;
+  border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #aab1bd;
+}
+
+/* Custom Leaflet overrides for Neumorphic styling */
+.leaflet-container {
+  background: #e0e5ec !important;
+  outline: none;
+}
+
+.leaflet-popup-content-wrapper {
+  background: transparent !important;
+  box-shadow: none !important;
+  padding: 0 !important;
+}
+
+.leaflet-popup-tip {
+  background: #e0e5ec !important;
+  box-shadow: 2px 2px 4px #b8bcc2 !important;
+  border: 1px solid rgba(255, 255, 255, 0.4);
+}
+
+.custom-neat-tooltip {
+  background: #e0e5ec !important;
+  border: 1px solid rgba(255, 255, 255, 0.5) !important;
+  border-radius: 8px !important;
+  box-shadow: 2px 2px 5px rgba(160, 165, 175, 0.3) !important;
+  color: #374151 !important;
+  font-family: var(--font-sans) !important;
+  font-size: 10px !important;
+  font-weight: 600 !important;
+  padding: 3px 8px !important;
+}
+
+/* Smooth Silk Flight Path tracking anim */
+@keyframes flightDash {
+  to {
+    stroke-dashoffset: -100;
+  }
+}
+
+.animated-flight-path {
+  stroke-dasharray: 8px, 6px;
+  animation: flightDash 4s linear infinite;
+}
+
